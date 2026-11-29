@@ -19,6 +19,14 @@
 | **[youtube-skills](https://github.com/moosaalzaabi1/youtube-skills)** | YouTube Transcript API skills for AI agents (OpenClaw, Hermes Agent, and more) |
 | **[Moosa.Craft](https://github.com/moosaalzaabi1/Moosa.Craft)** | Bespoke furniture workshop management — from inquiry to delivery, replacing WhatsApp + spreadsheets |
 
+## 🐍 Watch the snake eat my contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moosaalzaabi1/moosaalzaabi1/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moosaalzaabi1/moosaalzaabi1/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/moosaalzaabi1/moosaalzaabi1/output/github-contribution-grid-snake.svg" alt="Snake animation eating my contribution graph" />
+</picture>
+
 ## 📊 GitHub Stats
 
 <p align="center">
