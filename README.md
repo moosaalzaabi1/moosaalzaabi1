@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Moosa Al Zaabi
 
-<!--
-**moosaalzaabi1/moosaalzaabi1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI agent skills, trading co-pilots, and purpose-built software.
 
-Here are some ideas to get you started:
+## 🚀 What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+|---|---|
+| **[day-trader-skill](https://github.com/moosaalzaabi1/day-trader-skill)** | 11 Claude skills for day trading — chart scanning, breaking news, entry/exit timing, outcome replay |
+| **[trader-skill](https://github.com/moosaalzaabi1/trader-skill)** | 11 Claude skills — mirror trusted investors, track news & Congress, trade sizing with approval gates |
+| **[ECC](https://github.com/moosaalzaabi1/ECC)** | Agent harness performance optimization — skills, instincts, memory, security, research-first dev |
+| **[youtube-skills](https://github.com/moosaalzaabi1/youtube-skills)** | YouTube Transcript API skills for AI agents (OpenClaw, Hermes Agent, and more) |
+| **[Moosa.Craft](https://github.com/moosaalzaabi1/Moosa.Craft)** | Bespoke furniture workshop management — from inquiry to delivery, replacing WhatsApp + spreadsheets |
+
+## 🛠️ Focus areas
+- Claude Code & AI agent skill development
+- Trading automation (with human-in-the-loop approvals)
+- Agent harness performance & memory systems
+
+## 📫 Let's connect
+Open an issue on any of my repos — I'd love to hear from you.
