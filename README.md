@@ -1,6 +1,13 @@
+<div align="center">
+
 # 👋 Hi, I'm Moosa Al Zaabi
 
-I build AI agent skills, trading co-pilots, and purpose-built software.
+**I build AI agent skills, trading co-pilots, and purpose-built software.**
+
+<img src="https://komarev.com/ghpvc/?username=moosaalzaabi1&style=flat-square&color=blueviolet" alt="Profile views" />
+<a href="https://github.com/moosaalzaabi1?tab=followers"><img src="https://img.shields.io/github/followers/moosaalzaabi1?style=flat-square&label=Followers&logo=github" alt="Followers" /></a>
+
+</div>
 
 ## 🚀 What I'm building
 
@@ -12,10 +19,37 @@ I build AI agent skills, trading co-pilots, and purpose-built software.
 | **[youtube-skills](https://github.com/moosaalzaabi1/youtube-skills)** | YouTube Transcript API skills for AI agents (OpenClaw, Hermes Agent, and more) |
 | **[Moosa.Craft](https://github.com/moosaalzaabi1/Moosa.Craft)** | Bespoke furniture workshop management — from inquiry to delivery, replacing WhatsApp + spreadsheets |
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=moosaalzaabi1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Moosa's GitHub stats" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=moosaalzaabi1&theme=tokyonight&hide_border=true" alt="Moosa's GitHub streak" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moosaalzaabi1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="165" />
+</p>
+
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=moosaalzaabi1&theme=discord&no-frame=true&column=7" alt="Trophies" />
+</p>
+
+## 📈 Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=moosaalzaabi1&theme=react-dark&hide_border=true" alt="Moosa's contribution graph" width="100%" />
+
 ## 🛠️ Focus areas
 - Claude Code & AI agent skill development
 - Trading automation (with human-in-the-loop approvals)
 - Agent harness performance & memory systems
 
 ## 📫 Let's connect
+
+<p align="center">
+  <a href="https://github.com/moosaalzaabi1"><img src="https://img.shields.io/badge/GitHub-moosaalzaabi1-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+  <a href="mailto:moosasarhan81@gmail.com"><img src="https://img.shields.io/badge/Email-moosasarhan81%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
 Open an issue on any of my repos — I'd love to hear from you.
