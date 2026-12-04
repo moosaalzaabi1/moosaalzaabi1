@@ -2,22 +2,27 @@
 
 # 👋 Hi, I'm Moosa Al Zaabi
 
-**I build AI agent skills, trading co-pilots, and purpose-built software.**
+**Architect of digital darkness and narrative code. Building the backend for the Moosa Devil Transformation universe. Here, I commit more than code**
 
 <img src="https://komarev.com/ghpvc/?username=moosaalzaabi1&style=flat-square&color=blueviolet" alt="Profile views" />
 <a href="https://github.com/moosaalzaabi1?tab=followers"><img src="https://img.shields.io/github/followers/moosaalzaabi1?style=flat-square&label=Followers&logo=github" alt="Followers" /></a>
 
 </div>
 
+## 😈 The Moosa Devil Transformation universe
+
+**[moosa-devil-transformation](https://github.com/moosaalzaabi1/moosa-devil-transformation)** — the official home of the universe: narrative canon, lore, and narrative-code skills. Canon, lore, and systems that build each other.
+
 ## 🚀 What I'm building
 
 | Project | What it does |
 |---|---|
+| **[moosa-devil-transformation](https://github.com/moosaalzaabi1/moosa-devil-transformation)** | The universe itself — canon, lore, and the narrative-code skills that power it |
 | **[day-trader-skill](https://github.com/moosaalzaabi1/day-trader-skill)** | 11 Claude skills for day trading — chart scanning, breaking news, entry/exit timing, outcome replay |
 | **[trader-skill](https://github.com/moosaalzaabi1/trader-skill)** | 11 Claude skills — mirror trusted investors, track news & Congress, trade sizing with approval gates |
 | **[ECC](https://github.com/moosaalzaabi1/ECC)** | Agent harness performance optimization — skills, instincts, memory, security, research-first dev |
 | **[youtube-skills](https://github.com/moosaalzaabi1/youtube-skills)** | YouTube Transcript API skills for AI agents (OpenClaw, Hermes Agent, and more) |
-| **[Moosa.Craft](https://github.com/moosaalzaabi1/Moosa.Craft)** | Bespoke furniture workshop management — from inquiry to delivery, replacing WhatsApp + spreadsheets |
+| **[Moosa.Craft](https://github.com/moosaalzaabi1/Moosa.Craft)** | CraftQueue — bespoke furniture workshop management, from inquiry to delivery, replacing WhatsApp + spreadsheets |
 
 ## 🐍 Watch the snake eat my contributions
 
@@ -49,6 +54,7 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=moosaalzaabi1&theme=react-dark&hide_border=true" alt="Moosa's contribution graph" width="100%" />
 
 ## 🛠️ Focus areas
+- The Moosa Devil Transformation universe — canon, lore, and narrative-code
 - Claude Code & AI agent skill development
 - Trading automation (with human-in-the-loop approvals)
 - Agent harness performance & memory systems
@@ -58,6 +64,8 @@
 <p align="center">
   <a href="https://github.com/moosaalzaabi1"><img src="https://img.shields.io/badge/GitHub-moosaalzaabi1-181717?style=flat-square&logo=github" alt="GitHub" /></a>
   <a href="mailto:moosasarhan81@gmail.com"><img src="https://img.shields.io/badge/Email-moosasarhan81%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://twitter.com/MoosaWound"><img src="https://img.shields.io/badge/X-%40MoosaWound-1DA1F2?style=flat-square&logo=x&logoColor=white" alt="X / Twitter" /></a>
+  <a href="https://craftqueue.polsia.app/"><img src="https://img.shields.io/badge/Website-craftqueue.polsia.app-6c5ce7?style=flat-square&logo=vercel&logoColor=white" alt="Website" /></a>
 </p>
 
 Open an issue on any of my repos — I'd love to hear from you.
