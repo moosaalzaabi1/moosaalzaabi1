@@ -1,71 +1,86 @@
 <div align="center">
 
-# 👋 Hi, I'm Moosa Al Zaabi
+# 👋 Hi, I'm Moosa Alzaabi
 
-**Architect of digital darkness and narrative code. Building the backend for the Moosa Devil Transformation universe. Here, I commit more than code**
+**Software Engineer & AI Agent Architect** — Building purpose-built software: trading co-pilots, AI agent skills, workshop management systems
 
-<img src="https://komarev.com/ghpvc/?username=moosaalzaabi1&style=flat-square&color=blueviolet" alt="Profile views" />
-<a href="https://github.com/moosaalzaabi1?tab=followers"><img src="https://img.shields.io/github/followers/moosaalzaabi1?style=flat-square&label=Followers&logo=github" alt="Followers" /></a>
+[![GitHub followers](https://img.shields.io/github/followers/moosaalzaabi1?style=flat-square&logo=github)](https://github.com/moosaalzaabi1?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=moosaalzaabi1&style=flat-square&color=blueviolet)](https://github.com/moosaalzaabi1)
 
 </div>
 
-## 😈 The Moosa Devil Transformation universe
+---
 
-**[moosa-devil-transformation](https://github.com/moosaalzaabi1/moosa-devil-transformation)** — the official home of the universe: narrative canon, lore, and narrative-code skills. Canon, lore, and systems that build each other.
+## 🛠️ What I Build
 
-## 🚀 What I'm building
+| Area | Projects | Description |
+|------|----------|-------------|
+| **AI Agent Skills** | [ECC](https://github.com/moosaalzaabi1/ECC), [youtube-skills](https://github.com/moosaalzaabi1/youtube-skills) | Agent harness optimization, YouTube Transcript APIs for AI agents |
+| **Trading Co-pilots** | [day-trader-skill](https://github.com/moosaalzaabi1/day-trader-skill), [trader-skill](https://github.com/moosaalzaabi1/trader-skill) | 22+ Claude skills for chart scanning, news tracking, trade sizing, investor mirroring |
+| **Workshop Management** | [Moosa.Craft](https://github.com/moosaalzaabi1/Moosa.Craft) | CraftQueue — end-to-end bespoke furniture order management |
+| **Narrative Universe** | [moosa-devil-transformation](https://github.com/moosaalzaabi1/moosa-devil-transformation) | Narrative canon, lore, and narrative-code skills |
 
-| Project | What it does |
-|---|---|
-| **[moosa-devil-transformation](https://github.com/moosaalzaabi1/moosa-devil-transformation)** | The universe itself — canon, lore, and the narrative-code skills that power it |
-| **[day-trader-skill](https://github.com/moosaalzaabi1/day-trader-skill)** | 11 Claude skills for day trading — chart scanning, breaking news, entry/exit timing, outcome replay |
-| **[trader-skill](https://github.com/moosaalzaabi1/trader-skill)** | 11 Claude skills — mirror trusted investors, track news & Congress, trade sizing with approval gates |
-| **[ECC](https://github.com/moosaalzaabi1/ECC)** | Agent harness performance optimization — skills, instincts, memory, security, research-first dev |
-| **[youtube-skills](https://github.com/moosaalzaabi1/youtube-skills)** | YouTube Transcript API skills for AI agents (OpenClaw, Hermes Agent, and more) |
-| **[Moosa.Craft](https://github.com/moosaalzaabi1/Moosa.Craft)** | CraftQueue — bespoke furniture workshop management, from inquiry to delivery, replacing WhatsApp + spreadsheets |
+---
 
-## 🐍 Watch the snake eat my contributions
+## 🏗️ Featured Projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moosaalzaabi1/moosaalzaabi1/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moosaalzaabi1/moosaalzaabi1/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/moosaalzaabi1/moosaalzaabi1/output/github-contribution-grid-snake.svg" alt="Snake animation eating my contribution graph" />
-</picture>
+### 🤖 AI Agent Development
+- **[ECC](https://github.com/moosaalzaabi1/ECC)** — Agent harness performance optimization: skills, instincts, memory, security, research-first development for Claude Code, Codex, Opencode, Cursor
+- **[youtube-skills](https://github.com/moosaalzaabi1/youtube-skills)** — YouTube Transcript API skills for AI agents (OpenClaw, Hermes Agent, and other runtimes)
+
+### 📈 Trading Automation
+- **[day-trader-skill](https://github.com/moosaalzaabi1/day-trader-skill)** — 11 Claude skills: scan thousands of charts, track breaking news, time every entry/exit, replay outcomes
+- **[trader-skill](https://github.com/moosaalzaabi1/trader-skill)** — 11 Claude skills: mirror trusted investors, track news & Congress, size trades to budget, approval gates
+
+### 🪑 Workshop Management
+- **[Moosa.Craft](https://github.com/moosaalzaabi1/Moosa.Craft)** — CraftQueue: bespoke furniture workshop management from inquiry to delivery, replacing WhatsApp + spreadsheets
+
+### 😈 Narrative Universe
+- **[moosa-devil-transformation](https://github.com/moosaalzaabi1/moosa-devil-transformation)** — The official home of the universe: narrative canon, lore, and narrative-code skills
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages:** TypeScript, Python, Rust, JavaScript, Go  
+**AI/ML:** Claude Code, Agent SDKs, MicroLoRA, RAG, Vector Databases  
+**Infrastructure:** GitHub Actions, Docker, Cloudflare Workers, Supabase  
+**Tools:** Git, CLI automation, MCP servers, Swarm orchestration
+
+---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=moosaalzaabi1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Moosa's GitHub stats" height="165" />
-  <img src="https://streak-stats.demolab.com/?user=moosaalzaabi1&theme=tokyonight&hide_border=true" alt="Moosa's GitHub streak" height="165" />
-</p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=moosaalzaabi1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moosaalzaabi1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moosaalzaabi1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="165" />
-</p>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=moosaalzaabi1&theme=react-dark&hide_border=true" width="100%" />
+</div>
 
-## 🏆 Trophies
+---
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=moosaalzaabi1&theme=discord&no-frame=true&column=7" alt="Trophies" />
-</p>
+## 🏆 GitHub Trophies
 
-## 📈 Activity
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=moosaalzaabi1&theme=discord&no-frame=true&column=7" />
+</div>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=moosaalzaabi1&theme=react-dark&hide_border=true" alt="Moosa's contribution graph" width="100%" />
+---
 
-## 🛠️ Focus areas
-- The Moosa Devil Transformation universe — canon, lore, and narrative-code
-- Claude Code & AI agent skill development
-- Trading automation (with human-in-the-loop approvals)
-- Agent harness performance & memory systems
+## 🤝 Let's Connect
 
-## 📫 Let's connect
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/moosaalzaabi1"><img src="https://img.shields.io/badge/GitHub-moosaalzaabi1-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-  <a href="mailto:moosasarhan81@gmail.com"><img src="https://img.shields.io/badge/Email-moosasarhan81%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://twitter.com/MoosaWound"><img src="https://img.shields.io/badge/X-%40MoosaWound-1DA1F2?style=flat-square&logo=x&logoColor=white" alt="X / Twitter" /></a>
-  <a href="https://craftqueue.polsia.app/"><img src="https://img.shields.io/badge/Website-craftqueue.polsia.app-6c5ce7?style=flat-square&logo=vercel&logoColor=white" alt="Website" /></a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-moosaalzaabi1-181717?style=flat-square&logo=github)](https://github.com/moosaalzaabi1)
+[![Email](https://img.shields.io/badge/Email-moosasarhan81%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:moosasarhan81@gmail.com)
+[![X / Twitter](https://img.shields.io/badge/X-%40MoosaWound-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://twitter.com/MoosaWound)
+[![Website](https://img.shields.io/badge/Website-craftqueue.polsia.app-6C5CE7?style=flat-square&logo=vercel&logoColor=white)](https://craftqueue.polsia.app/)
 
-Open an issue on any of my repos — I'd love to hear from you.
+</div>
+
+---
+
+> 💡 **Open an issue on any of my repos** — I'd love to hear from you.
